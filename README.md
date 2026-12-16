@@ -68,3 +68,7 @@ Things to know:
 - **Timing.** Dynamic group membership and tag propagation can take minutes to hours.
 - **Admin visibility.** The scoped admin's Intune role assignment must include this tag. If that role assignment's *Scope (Groups)* is limited to specific groups, add this group there too.
 - **Revert.** Remove the group from the scope tag's Assignments, then delete the group.
+
+## Wait-CloudPcProvisioning — wait for a Cloud PC to finish provisioning
+
+[`Wait-CloudPcProvisioning/`](Wait-CloudPcProvisioning) polls Microsoft Graph (beta `virtualEndpoint/cloudPCs`, `CloudPC.Read.All`) until a user's Cloud PC, or a specific Cloud PC id, is provisioned, fails, or times out. It supports interactive, certificate, client-secret and managed-identity sign-in. Exit codes: `0` Ready, `1` Failed, `2` TimedOut, `3` Error. See the folder README for usage.
