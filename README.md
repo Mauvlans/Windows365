@@ -71,4 +71,4 @@ Things to know:
 
 ## Wait-CloudPcProvisioning — wait for a Cloud PC to finish provisioning
 
-[`Wait-CloudPcProvisioning/`](Wait-CloudPcProvisioning) polls Microsoft Graph (beta `virtualEndpoint/cloudPCs`, `CloudPC.Read.All`) until a user's Cloud PC, or a specific Cloud PC id, is provisioned, fails, or times out. It supports interactive, certificate, client-secret and managed-identity sign-in. Exit codes: `0` Ready, `1` Failed, `2` TimedOut, `3` Error. See the folder README for usage.
+[`Graph/Wait-CloudPcProvisioning/`](Graph/Wait-CloudPcProvisioning) polls Microsoft Graph (beta `virtualEndpoint/cloudPCs`, `CloudPC.Read.All`) until a user's Cloud PC, or a specific Cloud PC id, is provisioned, fails, or times out. It supports interactive, certificate, client-secret and managed-identity sign-in. Exit codes: `0` Ready, `1` Failed, `2` TimedOut, `3` Error. See the folder README for usage.
