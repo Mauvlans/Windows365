@@ -72,3 +72,7 @@ Things to know:
 ## Wait-CloudPcProvisioning — wait for a Cloud PC to finish provisioning
 
 [`graph/Wait-CloudPcProvisioning/`](graph/Wait-CloudPcProvisioning) polls Microsoft Graph (beta `virtualEndpoint/cloudPCs`, `CloudPC.Read.All`) until a user's Cloud PC, or a specific Cloud PC id, is provisioned, fails, or times out. It supports interactive, certificate, client-secret and managed-identity sign-in. Exit codes: `0` Ready, `1` Failed, `2` TimedOut, `3` Error. See the folder README for usage.
+
+## Get-W365NonWindowsClientAccess — who connects from macOS, iOS and Android
+
+[`graph/Get-W365NonWindowsClientAccess/`](graph/Get-W365NonWindowsClientAccess) reports which users connect to Cloud PCs from non-Windows clients. It joins Entra sign-in logs (client OS, client app) to the Cloud PC connection history report; with SSO enabled the match is exact (report `ActivityId` = Windows Cloud Login sign-in `correlationId`). Read-only, needs `AuditLog.Read.All`, `CloudPC.Read.All` and `Directory.Read.All`, and writes user, session and sign-in CSVs. See the folder README for usage.
